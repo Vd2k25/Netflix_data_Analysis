@@ -1,0 +1,10 @@
+NETFLIX DATA ANALYSIS SUMMARY
+______________________________
+Total Titles: 8807
+Total Movies: 6131
+Total TV Shows: 2676
+Most Common Release Year: 2018
+Most Common Rating: TV-MA
+Most Common Primary Country: United States
+Missing Date Added Values: 10
+Missing Duration Values: 0
