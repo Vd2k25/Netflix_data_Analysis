@@ -142,9 +142,13 @@ Important Analysis Notes and Limitations
 - Common-word analysis is a simple text-frequency exercise, not a
   complete natural-language-processing model.
 Author
-D.reddy vaishnavi 
+D.reddy vaishnavi
+
+
 B.Tech -- Computer Science and Engineering
+
 License and Dataset Attribution
+
 This project is intended for learning and educational purposes. Refer to
 the original Kaggle dataset page for its source and applicable dataset
 terms.
