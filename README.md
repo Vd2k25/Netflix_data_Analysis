@@ -32,6 +32,7 @@ rating         Content rating
 duration       Movie runtime or number of TV show seasons
 listed_in      Genres/categories
 description    Short description of the title
+
 Technologies Used
 - Python
 - NumPy
